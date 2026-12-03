@@ -1,6 +1,6 @@
 ---
 title: "他最大的梦想，是踏入中华大地-St Francis Xavier"
-date: 2021-12-03T16:23:04.310Z
+date: 2026-12-03T16:23:04.310Z
 author: Ida Gao
 cover: image.jpg
 images:
@@ -19,7 +19,7 @@ categories:
 
   
 
-###### 在生日倒计时的一个月里，小家伙一直问我，大家认识St Francis Xavier吗？是啊，说到方济各，大家都会想到大名鼎鼎的方济各.亚西西([《他跟太阳称兄道弟》](https://mp.weixin.qq.com/s?__biz=MzIzNjU0NDI1MA==&mid=2247485697&idx=1&sn=94ffc78796100af58a80835716437f84&chksm=e8d70094dfa089823d1c2310eefeb3784da37bca6d213ca25ca8f16c60dcd8b871f83d65aa33&token=2116872149&lang=zh_CN&scene=21#wechat_redirect))。那么，今天过节的这位方济各，又是谁呢？为了说他的故事，不妨先看看前情提要。你们看过这一篇吗？《[依纳爵的生命和改变](http://mp.weixin.qq.com/s?__biz=MzIzNjU0NDI1MA==&mid=2247484289&idx=1&sn=b02331235865d86c6a70717504b90cd4&chksm=e8d70a14dfa08302b23550dafd6e0c4d93b0df2579aea57ffa5d50184bae47e4b16df27c6a4a&scene=21#wechat_redirect) 》。
+###### 在生日倒计时的一个月里，小家伙一直问我，大家认识St Francis Xavier吗？是啊，说到方济各，大家都会想到大名鼎鼎的方济各.亚西西([《他跟太阳称兄道弟》]。那么，今天过节的这位方济各，又是谁呢？为了说他的故事，不妨先看看前情提要。你们看过这一篇吗？《依纳爵的生命和改变》。
 
 ######   
 
@@ -101,7 +101,7 @@ categories:
 
 ######   
 
-###### 1925年，方济各沙勿略与里修的小德兰(《[天堂最可爱的的小花-来自里修的她](http://mp.weixin.qq.com/s?__biz=MzIzNjU0NDI1MA==&mid=2247489978&idx=2&sn=0454e223d4809e5fd1deca54e4fd3d16&chksm=e8d7102fdfa09939d5a411b51b6bd012bd15955372ab22502bb791a28045838fd7785adf1e2d&scene=21#wechat_redirect)》《[遇见小德兰](http://mp.weixin.qq.com/s?__biz=MzIzNjU0NDI1MA==&mid=2247485606&idx=1&sn=9e7bc60d4e5ad5db9f96680a529b98fe&chksm=e8d70133dfa0882593caa08c5a17539fe9a8b7d23c19ae2eea7ef1331ecaf69e618fd4e9ec50&scene=21#wechat_redirect)》)被教会共同推为“传教者主保圣人”。他们两人，一个航海数万里，去到了当时西方人认为已经是天涯海角的遥远东方；一位终生生活于隐修院的高墙内，从未离开过，但用自己的生活、祈祷和克己，为全世界的传教士做出最有力的奉献和支持。天主的作为，如此奇妙莫测！
+###### 1925年，方济各沙勿略与里修的小德兰(《天堂最可爱的的小花-来自里修的她》《遇见小德兰》)被教会共同推为“传教者主保圣人”。他们两人，一个航海数万里，去到了当时西方人认为已经是天涯海角的遥远东方；一位终生生活于隐修院的高墙内，从未离开过，但用自己的生活、祈祷和克己，为全世界的传教士做出最有力的奉献和支持。天主的作为，如此奇妙莫测！
 
 ######   
 
