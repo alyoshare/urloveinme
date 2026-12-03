@@ -1,6 +1,6 @@
 ---
 title: "准备我们的心灵 - 乙年将临期第二主日Sunday School"
-date: 2023-12-09T09:06:09.570Z
+date: 2026-12-04T09:06:09.570Z
 author: Ida Gao
 cover: image.webp
 images:
@@ -36,7 +36,7 @@ categories:
 
   
 
-![ree](https://static.wixstatic.com/media/55472c_cd18782b05994cfd99159b24665274a1~mv2.webp/v1/fill/w_141,h_91,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/55472c_cd18782b05994cfd99159b24665274a1~mv2.webp)
+![ree](https://static.wixstatic.com/media/55472c_cd18782b05994cfd99159b24665274a1~mv2.webp)
 
   
 
@@ -48,7 +48,7 @@ categories:
 
   
 
-![ree](https://static.wixstatic.com/media/55472c_4c0384985f3d47bdb28f1467652bc84d~mv2.webp/v1/fill/w_147,h_147,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/55472c_4c0384985f3d47bdb28f1467652bc84d~mv2.webp)
+![ree](https://static.wixstatic.com/media/55472c_4c0384985f3d47bdb28f1467652bc84d~mv2.webp)
 
   
 
@@ -92,12 +92,11 @@ categories:
 
   
 
-![ree](https://static.wixstatic.com/media/55472c_f8f08ea68daf454c953ed4fcc27ff5f2~mv2.jpeg/v1/fill/w_130,h_173,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/55472c_f8f08ea68daf454c953ed4fcc27ff5f2~mv2.jpeg)
+![ree](https://static.wixstatic.com/media/55472c_f8f08ea68daf454c953ed4fcc27ff5f2~mv2.jpeg)
 
   
 
-若翰洗者，是最后一位先知。他如旧约的先知们所预言的，为耶稣和天国的到来而宣讲。若翰洗者其实在母胎中，就已经认识耶稣了，你们知道这段往事吗？_(请点击这一篇《_[_两位母亲的相拥_](http://mp.weixin.qq.com/s?__biz=MzIzNjU0NDI1MA==&mid=2247487960&idx=1&sn=af8491062d0b4603b603c3d316443d3b&chksm=e8d7184ddfa0915b2b5dd3482b5ec3e99591f14bcfc24f109b66af477410ed1544edbebbdcb6&scene=21#wechat_redirect)_》。)_
-
+若翰洗者，是最后一位先知。他如旧约的先知们所预言的，为耶稣和天国的到来而宣讲。若翰洗者其实在母胎中，就已经认识耶稣了，你们知道这段往事吗？_(请点击这一篇《_两位母亲的相拥_
   
 
 ![ree](https://static.wixstatic.com/media/55472c_9482ca972413467196fb89a8f6df5821~mv2.png)
@@ -270,7 +269,7 @@ categories:
 
 我们发详解说明书给你！
 
-![ree](https://static.wixstatic.com/media/55472c_72472a54fbea4eb9a85afa3e1a62aef5~mv2.jpeg/v1/fill/w_147,h_147,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/55472c_72472a54fbea4eb9a85afa3e1a62aef5~mv2.jpeg)
+![ree](https://static.wixstatic.com/media/55472c_72472a54fbea4eb9a85afa3e1a62aef5~mv2.jpeg)
 
   
 
