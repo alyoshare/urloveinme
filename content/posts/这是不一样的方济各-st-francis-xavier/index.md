@@ -6,7 +6,8 @@ cover: image.jpg
 images:
   - image.jpg
 categories:
-  - Uncategorized
+  - 遇见圣人
+  - Saints
 ---
 
 ###### 亲爱的孩子们，晚上好。今天这篇发得有点晚，因为今天我们家Iggy小朋友七岁了。小家伙的主保圣人是罗耀拉的依纳爵(St. Ignatius of Loyola)，而他生日这一天的瞻礼圣人，是依纳爵最好的朋友，方济各.沙勿略(St. Francis Xavier)。我们给他选领洗名字的时候，并没有想到这个，但有一天突然发现的时候，惊呼，在上主的手中，没有偶然！
