@@ -1,6 +1,6 @@
 ---
 title: "准备我们的心灵 - 乙年将临期第二主日Sunday School"
-date: 2026-12-04T09:06:09.570Z
+date: 2026-12-05T09:06:09.570Z
 author: Ida Gao
 cover: image.webp
 images:
