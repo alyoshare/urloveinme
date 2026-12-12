@@ -1,6 +1,6 @@
 ---
 title: "成为光的使者 - 乙年将临期第三主日Sunday School"
-date: 2023-12-16T02:32:28.448Z
+date: 2026-12-11T02:32:28.448Z
 author: Ida Gao
 cover: image.jpg
 images:
