@@ -1,6 +1,6 @@
 ---
 title: "那来自公元4世纪的古老对经- the O Antiphons of Advent - (12月23日更新完成)"
-date: 2022-12-17T15:18:47.822Z
+date: 2026-12-19T07:30:00.000Z
 author: Ida Gao
 cover: image.jpg
 images:

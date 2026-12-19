@@ -1,6 +1,6 @@
 ---
 title: "圣诞专题 - 祂有哪些称谓？"
-date: 2025-12-15T09:00:00.000Z
+date: 2026-12-19T07:30:00.000Z
 author: Ida Gao
 cover: image.jpg
 images:

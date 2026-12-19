@@ -1,6 +1,6 @@
 ---
 title: "祂的名号，万古长存 - 圣诞专题 之 耶稣的名字"
-date: 2024-12-24T16:50:07.405Z
+date: 2026-12-19T07:30:00.000Z
 author: Ida Gao
 cover: image.jpg
 images:

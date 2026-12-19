@@ -1,6 +1,6 @@
 ---
 title: "我们所怀的希望，是祂的爱 - 乙年将临期第一主日Sunday School"
-date: 2026-11-27T09:37:05.968Z
+date: 2026-12-19T07:30:00.000Z
 author: Ida Gao
 cover: image.jpg
 images:

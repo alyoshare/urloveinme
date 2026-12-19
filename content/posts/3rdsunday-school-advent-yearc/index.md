@@ -1,6 +1,6 @@
 ---
 title: "祂是我们喜乐的原因-丙年将临期第三主日Sunday School"
-date: 2024-12-13T13:31:25.817Z
+date: 2026-12-19T07:30:00.000Z
 author: Ida Gao
 cover: image.jpg
 images:

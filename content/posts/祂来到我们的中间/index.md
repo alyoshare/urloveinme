@@ -1,6 +1,6 @@
 ---
 title: "祂来到我们的中间"
-date: 2021-12-26T14:31:45.262Z
+date: 2026-12-19T07:30:00.000Z
 author: Ida Gao
 cover: image.jpg
 images:
