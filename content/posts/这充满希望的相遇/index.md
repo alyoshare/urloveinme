@@ -6,7 +6,8 @@ cover: image.jpg
 images:
   - image.jpg
 categories:
-  - Uncategorized
+  - 主日学
+  - Sunday School
 ---
 
 亲爱的孩子们，去年的今天，我们写了这篇文章，请点击_《_[_献主节，你家的蜡烛准备好了吗_](http://mp.weixin.qq.com/s?__biz=MzIzNjU0NDI1MA==&mid=2247486669&idx=1&sn=5eb77947a514d965ba02a24325e37f94&chksm=e8d70558dfa08c4e53b3e957bcd0a948b0657ecb3aec2b268e0b309e1ebd0f88d0aa4b85a099&scene=21#wechat_redirect)_》。_

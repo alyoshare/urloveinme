@@ -6,7 +6,8 @@ cover: image.jpg
 images:
   - image.jpg
 categories:
-  - Uncategorized
+  - 圣诞系列
+  - Christmas
 ---
 
 孩子们，你们知道吗？尽管很多日历上没有标注，但事实上，今天，12月17日，是一个值得纪念的日子。今天，标志着将临期的第二阶段，以将临期大对经(O Antiphons)串起来的七个黄金夜晚。对于我们教会的礼仪来说，这倒计时的七夜，仿佛咏叹调一样唱出了我们的翘首以待。我们称大对经(**Great Antiphons)或**“啊对经”**(O Antiphons)**，因为这七个对经经文都以“啊”开始。

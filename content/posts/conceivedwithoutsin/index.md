@@ -6,7 +6,7 @@ cover: image.jpg
 images:
   - image.jpg
 categories:
-  - Uncategorized
+  - Mother Mary
 ---
 
 熟悉我们的读者一定知道，每到圣母妈妈的节日，我们都会鼓励大家跟耶稣求一个恩宠。因为是祂的母亲，也是我们的母亲。

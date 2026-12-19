@@ -6,7 +6,8 @@ cover: image.jpg
 images:
   - image.jpg
 categories:
-  - Uncategorized
+  - 主日学
+  - Sunday School
 ---
 
 主日学的老师和孩子们，  

@@ -6,7 +6,8 @@ cover: image.png
 images:
   - image.png
 categories:
-  - Uncategorized
+  - 主日学
+  - Sunday School
 ---
 
 亲爱的孩子们，愿你们每一位都有神圣而美好的圣三主日。

@@ -6,7 +6,8 @@ cover: image.png
 images:
   - image.png
 categories:
-  - Uncategorized
+  - 花絮
+  - Misc
 ---
 
 许多读者会问，“回首加里肋亚”是一个团队吗？一年多前， 当我们创办这个信仰公众号后不久，接受了亚洲真理电台的采访。

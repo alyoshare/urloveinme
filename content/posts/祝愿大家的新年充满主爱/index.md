@@ -6,7 +6,8 @@ cover: image.jpg
 images:
   - image.jpg
 categories:
-  - Uncategorized
+  - 花絮
+  - Misc
 ---
 
 亲爱的每一位，

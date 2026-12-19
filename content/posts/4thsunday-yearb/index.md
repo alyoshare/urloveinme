@@ -6,7 +6,8 @@ cover: image.png
 images:
   - image.png
 categories:
-  - Uncategorized
+  - 主日学
+  - Sunday School
 ---
 
 亲爱的孩子们，主日好。

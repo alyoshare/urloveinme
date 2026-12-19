@@ -7,6 +7,7 @@ images:
   - image.jpg
 categories:
   - 圣周系列
+  - Holy Week
 ---
 
   

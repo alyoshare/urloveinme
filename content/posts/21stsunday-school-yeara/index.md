@@ -6,7 +6,8 @@ cover: image.jpg
 images:
   - image.jpg
 categories:
-  - Uncategorized
+  - 主日学
+  - Sunday School
 ---
 
 亲爱的孩子们，从你们出生到现在，已经听过许许多多次耶稣的名字，也听爸爸妈妈和老师们，说过许多耶稣的故事。对你们来说，耶稣是谁呢？

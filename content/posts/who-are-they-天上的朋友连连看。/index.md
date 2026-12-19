@@ -6,7 +6,8 @@ cover: image.jpg
 images:
   - image.jpg
 categories:
-  - Uncategorized
+  - 遇见圣人
+  - Saints
 ---
 
 前几天我们发布网站的时候，在公众号上给大家留了线索——

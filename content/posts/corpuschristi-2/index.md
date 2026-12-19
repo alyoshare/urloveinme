@@ -6,7 +6,8 @@ cover: image.jpg
 images:
   - image.jpg
 categories:
-  - Uncategorized
+  - 主日学
+  - Sunday School
 ---
 
 前年的这一天，我们写了

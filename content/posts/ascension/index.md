@@ -6,7 +6,8 @@ cover: image.jpg
 images:
   - image.jpg
 categories:
-  - Uncategorized
+  - 主日学
+  - Sunday School
 ---
 
 亲爱的孩子们，耶稣升天瞻礼喜乐！

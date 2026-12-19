@@ -6,7 +6,8 @@ cover: image.jpg
 images:
   - image.jpg
 categories:
-  - Uncategorized
+  - 主日学
+  - Sunday School
 ---
 
 亲爱的孩子们，今天教会庆祝“耶稣圣名节”(Memorial of the Most Holy Name of Jesus)。

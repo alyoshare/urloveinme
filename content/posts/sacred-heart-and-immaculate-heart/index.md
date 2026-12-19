@@ -6,7 +6,8 @@ cover: image.jpg
 images:
   - image.jpg
 categories:
-  - Uncategorized
+  - 主日学
+  - Sunday School
 ---
 
 一整个六月，教会都特别用来礼敬耶稣圣心。上个主日耶稣圣体圣血节(Corpus Christ)之后的礼拜五，是“耶稣圣心节”，礼拜六，则是“圣母无玷圣心节”。

@@ -6,7 +6,8 @@ cover: image.jpg
 images:
   - image.jpg
 categories:
-  - Uncategorized
+  - 主日学
+  - Sunday School
 ---
 
 亲爱的孩子们，6月，教会礼敬耶稣圣心。我们经常在祈祷里说，耶稣啊，我们把这些祈祷意向、这些我们爱着的人、这些祢托付给我们的人，放入祢的心中。你们可有想过，耶稣的心，是怎样的呢？

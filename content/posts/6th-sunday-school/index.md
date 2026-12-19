@@ -6,7 +6,8 @@ cover: image.jpg
 images:
   - image.jpg
 categories:
-  - Uncategorized
+  - 主日学
+  - Sunday School
 ---
 
 亲爱的孩子们，新春愉快！！昨晚，你们是不是向天主献上了无尽的感谢？今天一早，又做了怎样的祈祷？

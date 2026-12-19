@@ -6,7 +6,8 @@ cover: image.jpg
 images:
   - image.jpg
 categories:
-  - Uncategorized
+  - 圣周系列
+  - Holy Week
 ---
 
 亲爱的孩子们，这一周，我们一起看着耶稣进入耶路撒冷，陪伴耶稣与门徒们掰饼，陪伴耶稣山园祈祷，陪伴耶稣背着十字架走向加尔瓦略。每一天，当我想到耶稣时，我都会想，此刻，耶稣在经历什么？

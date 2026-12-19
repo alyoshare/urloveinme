@@ -6,7 +6,8 @@ cover: image.png
 images:
   - image.png
 categories:
-  - Uncategorized
+  - 主日学
+  - Sunday School
 ---
 
 主日好啊亲爱的孩子们～作为天主教友，最大的幸福之一，是可以来到上主的台前，在弥撒中，奉献我们的所思所言所行，在圣体内，携同全世界，与耶稣基督共融。

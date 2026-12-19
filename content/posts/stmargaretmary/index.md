@@ -6,7 +6,8 @@ cover: image.png
 images:
   - image.png
 categories:
-  - Uncategorized
+  - 遇见圣人
+  - Saints
 ---
 
 对耶稣圣心的敬礼，

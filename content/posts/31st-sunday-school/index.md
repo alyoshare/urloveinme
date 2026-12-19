@@ -6,7 +6,8 @@ cover: image.jpeg
 images:
   - image.jpeg
 categories:
-  - Uncategorized
+  - 主日学
+  - Sunday School
 ---
 
 亲爱的孩子们，主日好。我们听耶稣说了许多比喻和故事，而这个主日，福音带我们看见的，是耶稣与匝凯相遇的故事。

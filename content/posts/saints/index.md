@@ -6,7 +6,8 @@ cover: image.jpg
 images:
   - image.jpg
 categories:
-  - Uncategorized
+  - 遇见圣人
+  - Saints
 ---
 
 圣人是天主的朋友，也是我们的朋友，他们是此刻住在天堂里的人们。

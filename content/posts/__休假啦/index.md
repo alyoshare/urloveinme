@@ -6,7 +6,8 @@ cover: image.png
 images:
   - image.png
 categories:
-  - Uncategorized
+  - 花絮
+  - Misc
 ---
 
 夏日已至，近期阅读量寥寥。

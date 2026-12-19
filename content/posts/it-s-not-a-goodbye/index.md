@@ -6,7 +6,8 @@ cover: image.jpg
 images:
   - image.jpg
 categories:
-  - Uncategorized
+  - 花絮
+  - Misc
 ---
 
 对于离别，我很喜欢的一句话是：
