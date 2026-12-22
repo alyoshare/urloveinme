@@ -1,6 +1,6 @@
 ---
 title: "那至今回响的旷野呼声 - 甲年将临期第二主日Sunday School"
-date: 2026-12-19T07:30:00.000Z
+date: 2026-12-22T14:30:00.000Z
 author: Ida Gao
 cover: image.jpeg
 images:
