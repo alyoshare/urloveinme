@@ -1,6 +1,6 @@
 ---
 title: "在爱内喜乐 - 甲年将临期第三主日Gaudete Sunday School"
-date: 2026-12-22T14:30:00.000Z
+date: 2026-12-19T07:30:00.000Z
 author: Ida Gao
 cover: image.jpg
 images:
