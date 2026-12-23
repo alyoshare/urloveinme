@@ -1,6 +1,6 @@
 ---
 title: "Are you ready for Jesus?"
-date: 2026-12-22T14:30:00.000Z
+date: 2026-12-22T14:00:00.000Z
 author: Ida Gao
 cover: image.jpg
 images:
